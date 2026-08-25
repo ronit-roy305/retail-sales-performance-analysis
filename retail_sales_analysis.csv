@@ -1,0 +1,1002 @@
+Date,Product,Category,Region,Units Sold,Sales,Profit
+2025-01-01,Notebook,Office Supplies,Central,1,13.06,3.29
+2025-01-01,Desk,Furniture,South,6,1900.49,364.6
+2025-01-01,Headphones,Technology,East,3,336.03,49.34
+2025-01-01,Keyboard,Technology,West,1,87.14,22.2
+2025-01-02,Printer,Office Supplies,East,2,531.74,92.89
+2025-01-03,Pen Set,Office Supplies,Central,2,16.08,3.81
+2025-01-04,Laptop,Technology,Central,2,1805.64,350.52
+2025-01-04,Bookshelf,Furniture,East,5,1012.48,259.88
+2025-01-04,Headphones,Technology,East,1,123.88,29.49
+2025-01-05,Pen Set,Office Supplies,East,6,49.25,7.61
+2025-01-05,Keyboard,Technology,South,2,164.19,31.46
+2025-01-06,Headphones,Technology,South,3,393.35,54.42
+2025-01-07,Notebook,Office Supplies,West,1,11.54,2.07
+2025-01-07,Headphones,Technology,West,2,220.1,33.73
+2025-01-07,Notebook,Office Supplies,Central,5,58.97,14.88
+2025-01-08,Keyboard,Technology,East,1,83.11,11.07
+2025-01-08,Monitor,Technology,West,7,1969.11,466.55
+2025-01-08,Notebook,Office Supplies,,6,74.8,13.34
+2025-01-09,Notebook,Office Supplies,Central,2,24.75,5.15
+2025-01-10,Office Chair,Furniture,West,7,1314.15,279.44
+2025-01-11,Monitor,Technology,East,3,960.29,264.99
+2025-01-11,Headphones,Technology,West,6,658.23,101.19
+2025-01-12,Desk,Furniture,East,4,1493.06,371.63
+2025-01-12,Desk,Furniture,Central,3,1081.56,212.73
+2025-01-13,Monitor,Technology,West,7,2121.87,395.79
+2025-01-13,Notebook,Office Supplies,West,1,12.18,1.86
+2025-01-13,Headphones,Technology,South,2,230.17,36.18
+2025-01-14,Keyboard,Technology,East,1,80.67,17.86
+2025-01-14,Office Chair,Furniture,West,6,1129.73,224.12
+2025-01-14,Printer,Office Supplies,Central,3,695.94,147.7
+2025-01-14,Monitor,Technology,East,4,1157.41,143.13
+2025-01-14,Laptop,Technology,East,1,982.45,175.73
+2025-01-15,Pen Set,Office Supplies,East,6,43.21,9.32
+2025-01-16,Laptop,Technology,East,2,1856.65,363.1
+2025-01-16,Keyboard,Technology,East,6,472.11,130.99
+2025-01-16,Monitor,Technology,East,1,306.95,48.28
+2025-01-17,Keyboard,Technology,West,2,175.06,24.18
+2025-01-17,Office Chair,Furniture,Central,6,1071.94,296.88
+2025-01-18,Notebook,Office Supplies,East,3,37.98,7.31
+2025-01-19,Monitor,Technology,East,6,1772.16,494.97
+2025-01-19,Printer,Office Supplies,Central,4,1087.7,245.69
+2025-01-19,Desk,Furniture,Central,1,363.75,84.51
+2025-01-20,Headphones,Technology,West,3,,61.19
+2025-01-21,Headphones,Technology,South,4,511.75,106.02
+2025-01-22,Printer,Office Supplies,West,5,1331.48,294.3
+2025-01-24,Notebook,Office Supplies,South,5,55.56,12.68
+2025-01-24,Office Chair,Furniture,West,2,366.7,66.98
+2025-01-24,Bookshelf,Furniture,West,6,1346.23,291.25
+2025-01-25,Pen Set,Office Supplies,Central,2,17.48,3.63
+2025-01-25,Printer,Office Supplies,East,6,1460.26,191.16
+2025-01-25,Desk,Furniture,West,2,648.55,167.28
+2025-01-25,Keyboard,Technology,West,6,521.09,70.13
+2025-01-25,Notebook,Office Supplies,West,4,52.03,9.13
+2025-01-25,Monitor,Technology,Central,3,895.37,187.77
+2025-01-27,Pen Set,Office Supplies,South,5,40.32,10.52
+2025-01-28,Pen Set,Office Supplies,West,1,8.57,1.04
+2025-01-28,Keyboard,Technology,South,7,552.47,106.75
+2025-01-28,Pen Set,Office Supplies,Central,3,22.44,3.05
+2025-01-28,Pen Set,Office Supplies,West,6,49.15,10.61
+2025-01-29,Bookshelf,Furniture,East,2,459.89,115.36
+2025-01-29,Desk,Furniture,East,2,726.77,166.66
+2025-01-29,Headphones,Technology,Central,4,448.31,67.78
+2025-01-29,Pen Set,Office Supplies,Central,5,41.86,9.55
+2025-01-29,Pen Set,Office Supplies,East,2,17.08,3.24
+2025-01-29,Notebook,Office Supplies,East,3,32.72,8.39
+2025-01-30,Desk,Furniture,South,2,661.68,120.08
+2025-01-30,Office Chair,Furniture,West,2,382.9,61.44
+2025-01-30,Office Chair,Furniture,West,4,693.36,171.0
+2025-01-30,Keyboard,Technology,Central,7,568.64,148.04
+2025-01-30,Monitor,Technology,South,6,1719.33,417.75
+2025-02-01,Notebook,Office Supplies,Central,6,78.32,20.6
+2025-02-01,Printer,Office Supplies,West,7,1733.88,435.95
+2025-02-01,Headphones,Technology,Central,1,128.93,26.71
+2025-02-02,Keyboard,Technology,West,3,233.85,58.7
+2025-02-03,Printer,Office Supplies,East,6,1471.57,293.72
+2025-02-03,Keyboard,Technology,East,7,566.17,121.2
+2025-02-05,Notebook,Office Supplies,East,5,56.04,14.78
+2025-02-05,Pen Set,Office Supplies,West,5,38.84,7.8
+2025-02-06,Laptop,Technology,Central,3,2464.56,620.97
+2025-02-07,Monitor,Technology,Central,4,1237.94,171.73
+2025-02-07,Notebook,Office Supplies,West,6,77.25,16.03
+2025-02-08,Keyboard,Technology,Central,1,85.11,21.1
+2025-02-08,Printer,Office Supplies,South,4,974.43,220.09
+2025-02-09,Notebook,Office Supplies,Central,3,34.79,8.04
+2025-02-09,Keyboard,Technology,Central,2,171.66,40.76
+2025-02-10,Keyboard,Technology,Central,7,550.22,122.91
+2025-02-10,Bookshelf,Furniture,West,7,1674.04,454.63
+2025-02-11,Monitor,Technology,Central,1,279.88,41.7
+2025-02-11,Headphones,Technology,Central,1,109.44,15.43
+2025-02-11,Keyboard,Technology,East,5,436.5,61.68
+2025-02-11,Office Chair,Furniture,West,1,191.43,34.63
+2025-02-11,Bookshelf,Furniture,Central,2,478.06,97.39
+2025-02-12,Pen Set,Office Supplies,Central,6,45.37,9.44
+2025-02-12,Pen Set,Office Supplies,West,3,25.48,5.82
+2025-02-13,Monitor,Technology,East,6,1760.66,436.18
+2025-02-13,Office Chair,Furniture,East,7,1343.54,358.65
+2025-02-14,Printer,Office Supplies,West,3,744.82,194.14
+2025-02-14,Printer,Office Supplies,East,7,1834.22,473.37
+2025-02-14,Keyboard,Technology,Central,5,408.02,52.46
+2025-02-14,Notebook,Office Supplies,South,3,36.53,7.69
+2025-02-15,Office Chair,Furniture,South,1,162.66,32.07
+2025-02-15,Bookshelf,Furniture,South,7,1581.9,282.05
+2025-02-16,Bookshelf,Furniture,Central,3,718.67,160.03
+2025-02-16,Monitor,Technology,West,7,2002.39,347.83
+2025-02-16,Printer,Office Supplies,Central,1,270.75,55.58
+2025-02-16,Notebook,Office Supplies,East,3,35.58,7.96
+2025-02-17,Headphones,Technology,South,4,492.69,69.37
+2025-02-17,Headphones,Technology,South,3,350.72,75.82
+2025-02-17,Bookshelf,Furniture,West,2,401.89,104.64
+2025-02-18,Headphones,Technology,West,6,655.13,165.96
+2025-02-18,Office Chair,Furniture,South,1,184.14,44.92
+2025-02-19,Desk,Furniture,South,6,2030.05,463.68
+2025-02-19,Printer,Office Supplies,South,6,1355.36,335.43
+2025-02-19,Laptop,Technology,South,7,6380.51,1032.28
+2025-02-19,Printer,Office Supplies,Central,5,1222.96,275.73
+2025-02-19,Desk,Furniture,West,4,1272.68,286.38
+2025-02-20,Desk,Furniture,East,3,1151.03,257.74
+2025-02-20,Keyboard,Technology,West,5,364.61,63.73
+2025-02-20,Bookshelf,Furniture,Central,1,241.04,35.9
+2025-02-21,Desk,Furniture,West,7,2347.35,458.2
+2025-02-21,Keyboard,Technology,West,3,258.89,34.16
+2025-02-21,Notebook,Office Supplies,West,4,46.15,11.47
+2025-02-21,Office Chair,Furniture,South,6,1119.45,177.67
+2025-02-22,Headphones,Technology,South,4,459.84,96.62
+2025-02-23,Printer,Office Supplies,South,7,1716.65,230.07
+2025-02-23,Desk,Furniture,East,6,2295.95,506.25
+2025-02-23,Laptop,Technology,West,4,3279.34,904.09
+2025-02-24,Monitor,Technology,South,2,636.99,102.31
+2025-02-24,Desk,Furniture,Central,2,763.57,108.12
+2025-02-25,Printer,Office Supplies,East,4,969.18,140.25
+2025-02-25,Keyboard,Technology,Central,3,252.77,47.06
+2025-02-26,Office Chair,Furniture,West,7,1234.27,307.28
+2025-02-26,Headphones,Technology,West,6,649.28,181.57
+2025-02-27,Notebook,Office Supplies,West,1,13.0,1.77
+2025-02-27,Notebook,Office Supplies,Central,3,35.61,5.83
+2025-02-28,Pen Set,Office Supplies,South,4,34.83,7.8
+2025-02-28,Printer,Office Supplies,West,6,1643.42,405.99
+2025-03-01,Headphones,Technology,West,3,372.9,49.32
+2025-03-01,Keyboard,Technology,Central,4,319.89,42.33
+2025-03-02,Laptop,Technology,Central,7,6288.78,1687.52
+2025-03-02,Laptop,Technology,West,5,4413.58,912.76
+2025-03-02,Office Chair,Furniture,West,5,870.21,108.07
+2025-03-03,Headphones,Technology,East,3,395.22,94.43
+2025-03-03,Keyboard,Technology,South,3,238.28,56.15
+2025-03-04,Laptop,Technology,East,2,1939.18,372.26
+2025-03-04,Bookshelf,Furniture,East,6,1268.45,320.54
+2025-03-04,Laptop,Technology,East,6,5795.75,1616.63
+2025-03-04,Bookshelf,Furniture,East,4,824.47,138.46
+2025-03-05,Bookshelf,Furniture,Central,1,224.37,33.36
+2025-03-05,Keyboard,Technology,East,3,223.18,43.37
+2025-03-06,Desk,Furniture,South,6,1925.84,244.35
+2025-03-06,Notebook,Office Supplies,East,2,21.66,3.44
+2025-03-06,Notebook,Office Supplies,West,5,54.04,10.53
+2025-03-08,Headphones,Technology,South,7,901.55,139.28
+2025-03-08,Bookshelf,Furniture,Central,5,1133.6,179.23
+2025-03-08,Headphones,Technology,Central,3,333.78,45.36
+2025-03-08,Laptop,Technology,West,2,1703.1,328.86
+2025-03-09,Laptop,Technology,Central,3,2747.52,484.93
+2025-03-09,Pen Set,Office Supplies,West,5,41.86,10.72
+2025-03-09,Headphones,Technology,West,4,458.64,75.7
+2025-03-10,Desk,Furniture,Central,7,2448.48,653.04
+2025-03-10,Office Chair,Furniture,Central,1,170.91,22.22
+2025-03-10,Laptop,Technology,East,6,5358.67,1055.36
+2025-03-10,Monitor,Technology,South,5,1646.48,314.35
+2025-03-11,Printer,Office Supplies,East,5,1136.31,175.98
+2025-03-11,Keyboard,Technology,South,2,170.61,25.31
+2025-03-11,Notebook,Office Supplies,South,5,55.88,14.33
+2025-03-12,Laptop,Technology,South,7,6312.74,1488.2
+2025-03-13,Laptop,Technology,Central,1,841.23,152.06
+2025-03-13,Laptop,Technology,South,2,1747.23,275.89
+2025-03-14,Printer,Office Supplies,South,4,973.39,170.31
+2025-03-14,Monitor,Technology,Central,1,293.06,67.04
+2025-03-14,Monitor,Technology,East,5,1520.1,362.01
+2025-03-15,Keyboard,Technology,South,5,398.64,56.35
+2025-03-15,Keyboard,Technology,South,1,77.71,20.84
+2025-03-16,Keyboard,Technology,East,7,574.74,73.97
+2025-03-16,Office Chair,Furniture,West,6,994.61,139.82
+2025-03-16,Headphones,Technology,East,2,236.9,50.31
+2025-03-17,Headphones,Technology,West,3,384.46,54.98
+2025-03-17,Headphones,Technology,Central,4,476.13,89.97
+2025-03-17,Bookshelf,Furniture,West,1,198.6,26.42
+2025-03-17,Headphones,Technology,East,1,118.99,18.59
+2025-03-17,Headphones,Technology,West,6,759.44,164.27
+2025-03-17,Laptop,Technology,Central,1,977.57,225.16
+2025-03-18,Bookshelf,Furniture,East,5,1019.3,164.94
+2025-03-18,Bookshelf,Furniture,South,2,468.44,95.37
+2025-03-18,Notebook,Office Supplies,West,2,23.73,4.76
+2025-03-18,Printer,Office Supplies,South,6,1457.34,249.99
+2025-03-19,Keyboard,Technology,East,2,163.02,32.52
+2025-03-20,Desk,Furniture,Central,6,1973.58,368.93
+2025-03-20,Office Chair,Furniture,West,4,775.57,194.34
+2025-03-20,Printer,Office Supplies,East,3,769.51,197.99
+2025-03-22,Printer,Office Supplies,East,4,989.76,143.95
+2025-03-23,Desk,Furniture,East,3,1100.74,218.84
+2025-03-23,Office Chair,Furniture,South,4,764.74,166.91
+2025-03-23,Bookshelf,Furniture,East,3,699.31,132.65
+2025-03-24,Office Chair,Furniture,East,7,1169.85,163.1
+2025-03-24,Bookshelf,Furniture,West,1,217.76,47.46
+2025-03-25,Notebook,Office Supplies,West,3,38.93,5.54
+2025-03-25,Office Chair,Furniture,South,4,660.53,165.48
+2025-03-25,Desk,Furniture,West,5,1841.03,351.21
+2025-03-25,Headphones,Technology,South,7,848.0,212.65
+2025-03-25,Laptop,Technology,West,7,5835.48,1510.74
+2025-03-25,Notebook,Office Supplies,West,1,11.03,2.47
+2025-03-25,Keyboard,Technology,East,1,74.38,13.86
+2025-03-25,Printer,Office Supplies,East,7,1599.85,212.51
+2025-03-26,Bookshelf,Furniture,West,6,1427.46,397.75
+2025-03-27,Notebook,Office Supplies,East,7,84.73,11.28
+2025-03-27,Desk,Furniture,West,6,2083.06,432.14
+2025-03-27,Office Chair,Furniture,East,5,811.99,151.5
+2025-03-27,Desk,Furniture,South,4,1384.05,302.74
+2025-03-27,Laptop,Technology,West,5,4734.89,594.94
+2025-03-28,Notebook,Office Supplies,East,5,58.14,11.27
+2025-03-28,Keyboard,Technology,West,6,454.8,125.26
+2025-03-28,Desk,Furniture,East,5,1827.68,331.85
+2025-03-28,Office Chair,Furniture,West,3,551.12,139.03
+2025-03-28,Monitor,Technology,East,4,1082.64,153.63
+2025-03-28,Desk,Furniture,West,1,323.92,45.41
+2025-03-29,Desk,Furniture,West,4,1476.06,294.95
+2025-03-29,Headphones,Technology,Central,5,639.3,102.75
+2025-03-29,Bookshelf,Furniture,South,7,1611.7,333.23
+2025-03-29,Monitor,Technology,South,5,1367.06,331.71
+2025-03-31,Printer,Office Supplies,West,3,760.43,122.83
+2025-04-01,Notebook,Office Supplies,West,7,77.38,20.09
+2025-04-02,Office Chair,Furniture,East,5,934.92,139.53
+2025-04-02,Notebook,Office Supplies,Central,2,24.51,4.6
+2025-04-02,Laptop,Technology,Central,1,835.06,159.54
+2025-04-03,Desk,Furniture,East,1,348.74,52.79
+2025-04-04,Headphones,Technology,East,4,475.99,116.63
+2025-04-04,Desk,Furniture,West,6,1961.7,244.97
+2025-04-04,Keyboard,Technology,East,1,73.69,18.06
+2025-04-05,Desk,Furniture,West,4,1298.98,342.57
+2025-04-06,Keyboard,Technology,Central,7,555.71,148.57
+2025-04-07,Keyboard,Technology,West,5,434.43,69.72
+2025-04-08,Laptop,Technology,East,6,5322.92,758.8
+2025-04-08,Pen Set,Office Supplies,East,2,16.77,3.7
+2025-04-08,Monitor,Technology,East,4,1263.65,338.79
+2025-04-09,Desk,Furniture,East,7,2639.22,510.33
+2025-04-09,Office Chair,Furniture,East,4,687.65,116.22
+2025-04-09,Printer,Office Supplies,South,1,274.75,40.61
+2025-04-09,Bookshelf,Furniture,East,3,612.23,157.62
+2025-04-10,Printer,Office Supplies,East,6,1576.21,198.21
+2025-04-10,Pen Set,Office Supplies,West,1,7.29,1.14
+2025-04-10,Bookshelf,Furniture,Central,1,215.74,54.66
+2025-04-10,Bookshelf,Furniture,Central,1,224.3,58.0
+2025-04-11,Printer,Office Supplies,East,6,1399.66,209.68
+2025-04-12,Monitor,Technology,Central,4,1128.77,273.04
+2025-04-12,Keyboard,Technology,East,5,401.11,80.79
+2025-04-12,Laptop,Technology,West,4,3314.23,564.53
+2025-04-12,Laptop,Technology,Central,3,2764.35,414.27
+2025-04-12,Office Chair,Furniture,West,1,166.03,33.64
+2025-04-13,Laptop,Technology,South,2,1915.63,230.36
+2025-04-13,Office Chair,Furniture,East,4,741.62,132.27
+2025-04-13,Laptop,Technology,East,1,949.77,206.87
+2025-04-13,Bookshelf,Furniture,South,4,935.26,204.29
+2025-04-13,Printer,Office Supplies,West,7,1578.53,299.92
+2025-04-14,Headphones,Technology,East,7,894.67,228.3
+2025-04-16,Laptop,Technology,Central,6,4907.94,807.12
+2025-04-16,Printer,Office Supplies,Central,2,517.04,140.76
+2025-04-16,Monitor,Technology,Central,2,545.4,76.47
+2025-04-17,Desk,Furniture,South,2,631.17,97.72
+2025-04-17,Bookshelf,Furniture,South,7,1639.57,342.65
+2025-04-17,Notebook,Office Supplies,East,1,11.66,2.39
+2025-04-17,Printer,Office Supplies,Central,5,1349.18,177.29
+2025-04-18,Notebook,Office Supplies,Central,6,66.41,10.84
+2025-04-18,Office Chair,Furniture,South,5,948.26,189.72
+2025-04-18,Bookshelf,Furniture,Central,4,814.17,225.25
+2025-04-19,Office Chair,Furniture,West,7,1200.75,268.06
+2025-04-19,Headphones,Technology,West,4,452.01,63.85
+2025-04-19,Headphones,Technology,East,1,115.04,18.7
+2025-04-19,Headphones,Technology,Central,6,698.24,142.06
+2025-04-19,Desk,Furniture,South,5,1811.11,303.32
+2025-04-19,Office Chair,Furniture,South,1,174.25,36.0
+2025-04-19,Desk,Furniture,East,4,1331.49,222.77
+2025-04-20,Printer,Office Supplies,West,3,726.29,148.47
+2025-04-20,Laptop,Technology,South,7,6912.11,829.66
+2025-04-20,Office Chair,Furniture,West,2,384.47,53.98
+2025-04-20,Office Chair,Furniture,South,3,518.33,81.48
+2025-04-21,Bookshelf,Furniture,South,5,1091.54,132.61
+2025-04-21,Headphones,Technology,South,7,909.14,113.39
+2025-04-21,Printer,Office Supplies,South,1,268.61,72.29
+2025-04-21,Monitor,Technology,East,5,1470.81,334.76
+2025-04-21,Desk,Furniture,West,6,2104.92,415.36
+2025-04-22,Monitor,Technology,Central,5,1543.98,241.29
+2025-04-22,Office Chair,Furniture,South,3,538.69,71.73
+2025-04-22,Headphones,Technology,South,6,786.83,105.66
+2025-04-22,Pen Set,Office Supplies,East,6,49.62,9.62
+2025-04-22,Bookshelf,Furniture,East,6,1348.96,312.88
+2025-04-22,Keyboard,Technology,East,3,258.07,57.52
+2025-04-23,Printer,Office Supplies,East,7,1915.21,299.84
+2025-04-23,Laptop,Technology,Central,4,3816.98,926.21
+2025-04-23,Desk,Furniture,South,4,1340.54,226.66
+2025-04-23,Notebook,Office Supplies,Central,3,35.73,9.23
+2025-04-23,Bookshelf,Furniture,West,2,439.74,106.62
+2025-04-23,Headphones,Technology,Central,4,460.52,97.0
+2025-04-23,Monitor,Technology,South,2,575.35,70.36
+2025-04-24,Laptop,Technology,East,6,5683.29,717.4
+2025-04-24,Desk,Furniture,West,6,2149.5,556.77
+2025-04-24,Printer,Office Supplies,West,4,954.76,256.38
+2025-04-26,Headphones,Technology,South,6,684.79,185.89
+2025-04-27,Printer,Office Supplies,West,3,783.32,160.85
+2025-04-27,Bookshelf,Furniture,Central,7,1477.58,395.85
+2025-04-27,Notebook,Office Supplies,West,7,77.74,20.08
+2025-04-27,Laptop,Technology,West,3,2925.95,796.29
+2025-04-28,Keyboard,Technology,East,3,245.4,63.75
+2025-04-28,Bookshelf,Furniture,East,6,1421.43,222.44
+2025-04-28,Office Chair,Furniture,West,2,389.14,87.01
+2025-04-28,Desk,Furniture,East,1,327.14,72.63
+2025-04-29,Laptop,Technology,East,7,6255.91,1598.9
+2025-04-29,Office Chair,Furniture,East,5,928.57,185.45
+2025-04-30,Keyboard,Technology,South,1,85.38,21.47
+2025-04-30,Bookshelf,Furniture,South,1,217.64,56.21
+2025-04-30,Monitor,Technology,Central,1,307.57,63.06
+2025-04-30,Pen Set,Office Supplies,East,1,8.71,2.17
+2025-05-01,Laptop,Technology,Central,6,5676.66,996.89
+2025-05-02,Desk,Furniture,East,5,1704.64,306.78
+2025-05-02,Bookshelf,Furniture,Central,3,722.81,125.7
+2025-05-02,Notebook,Office Supplies,South,7,83.57,10.13
+2025-05-02,Bookshelf,Furniture,West,6,1355.54,288.92
+2025-05-02,Office Chair,Furniture,East,5,983.22,215.66
+2025-05-02,Laptop,Technology,South,3,2601.14,678.07
+2025-05-03,Keyboard,Technology,West,5,407.58,89.12
+2025-05-03,Headphones,Technology,South,5,566.15,127.89
+2025-05-04,Laptop,Technology,Central,6,5659.19,1539.58
+2025-05-04,Office Chair,Furniture,East,4,711.66,123.48
+2025-05-04,Office Chair,Furniture,East,4,768.53,126.56
+2025-05-04,Bookshelf,Furniture,South,3,617.05,103.26
+2025-05-05,Keyboard,Technology,Central,2,167.18,20.48
+2025-05-05,Office Chair,Furniture,South,6,1054.91,205.21
+2025-05-05,Headphones,Technology,West,3,374.28,68.58
+2025-05-05,Bookshelf,Furniture,Central,3,666.0,86.56
+2025-05-06,Keyboard,Technology,South,5,419.86,87.86
+2025-05-06,Laptop,Technology,Central,7,6062.13,1384.22
+2025-05-06,Monitor,Technology,Central,4,1296.94,344.34
+2025-05-06,Desk,Furniture,East,5,1910.02,501.23
+2025-05-06,Desk,Furniture,Central,1,356.17,60.75
+2025-05-06,Bookshelf,Furniture,South,1,198.06,33.27
+2025-05-08,Laptop,Technology,West,2,1766.37,252.46
+2025-05-09,Headphones,Technology,South,3,360.92,71.12
+2025-05-09,Notebook,Office Supplies,East,1,12.49,2.69
+2025-05-09,Printer,Office Supplies,South,3,719.53,161.07
+2025-05-09,Desk,Furniture,Central,7,2554.35,311.22
+2025-05-10,Laptop,Technology,Central,3,2616.89,722.52
+2025-05-10,Keyboard,Technology,West,1,87.92,11.36
+2025-05-10,Headphones,Technology,Central,6,691.55,145.33
+2025-05-11,Printer,Office Supplies,South,3,704.93,161.31
+2025-05-11,Pen Set,Office Supplies,South,6,46.42,6.86
+2025-05-11,Monitor,Technology,East,1,271.76,68.39
+2025-05-11,Notebook,Office Supplies,East,3,35.33,9.35
+2025-05-12,Desk,Furniture,Central,5,1741.72,347.66
+2025-05-13,Printer,Office Supplies,Central,2,468.74,120.61
+2025-05-14,Monitor,Technology,Central,1,288.17,68.28
+2025-05-14,Bookshelf,Furniture,Central,4,925.69,257.43
+2025-05-14,Notebook,Office Supplies,South,5,60.18,8.78
+2025-05-15,Keyboard,Technology,South,4,342.21,42.36
+2025-05-16,Laptop,Technology,South,3,2478.4,581.98
+2025-05-16,Pen Set,Office Supplies,South,4,31.84,5.77
+2025-05-17,Pen Set,Office Supplies,South,4,32.97,8.35
+2025-05-17,Laptop,Technology,Central,2,1678.6,361.29
+2025-05-18,Headphones,Technology,South,3,376.25,82.31
+2025-05-18,Headphones,Technology,Central,4,467.1,82.49
+2025-05-19,Pen Set,Office Supplies,West,6,43.41,7.3
+2025-05-19,Headphones,Technology,South,1,109.02,17.71
+2025-05-19,Printer,Office Supplies,East,3,736.46,164.7
+2025-05-20,Keyboard,Technology,Central,4,306.88,51.5
+2025-05-20,Bookshelf,Furniture,Central,4,956.31,237.37
+2025-05-20,Bookshelf,Furniture,East,3,717.42,135.51
+2025-05-20,Desk,Furniture,Central,6,2285.46,467.96
+2025-05-21,Printer,Office Supplies,West,5,1173.64,172.07
+2025-05-21,Pen Set,Office Supplies,West,4,33.13,7.46
+2025-05-21,Office Chair,Furniture,West,5,979.03,242.61
+2025-05-21,Pen Set,Office Supplies,Central,4,32.04,6.1
+2025-05-22,Bookshelf,Furniture,South,6,1418.0,343.96
+2025-05-22,Headphones,Technology,East,7,831.05,166.41
+2025-05-23,Desk,Furniture,East,5,1703.26,312.36
+2025-05-23,Office Chair,Furniture,Central,5,919.28,190.72
+2025-05-25,Headphones,Technology,East,6,759.83,184.9
+2025-05-25,Notebook,Office Supplies,East,5,60.52,9.47
+2025-05-25,Headphones,Technology,Central,5,570.64,78.14
+2025-05-26,Pen Set,Office Supplies,South,6,44.33,9.41
+2025-05-26,Keyboard,Technology,West,7,593.18,96.99
+2025-05-26,Printer,Office Supplies,Central,4,900.84,204.73
+2025-05-26,Desk,Furniture,South,1,335.74,48.0
+2025-05-26,Bookshelf,Furniture,Central,2,438.59,88.71
+2025-05-27,Desk,Furniture,West,3,1113.49,218.97
+2025-05-27,Bookshelf,Furniture,West,4,931.71,210.11
+2025-05-27,Pen Set,Office Supplies,East,3,25.65,4.36
+2025-05-27,Pen Set,Office Supplies,Central,6,44.46,7.29
+2025-05-28,Desk,Furniture,East,4,1416.7,172.22
+2025-05-28,Laptop,Technology,South,6,5354.66,721.46
+2025-05-28,Laptop,Technology,West,4,3658.46,587.48
+2025-05-29,Notebook,Office Supplies,East,7,86.67,20.0
+2025-05-29,Desk,Furniture,South,2,671.0,185.73
+2025-05-29,Keyboard,Technology,Central,7,510.13,88.57
+2025-05-29,Bookshelf,Furniture,South,6,1362.51,180.6
+2025-05-30,Keyboard,Technology,Central,3,258.38,39.38
+2025-05-30,Printer,Office Supplies,South,7,1822.69,502.41
+2025-05-31,Printer,Office Supplies,South,6,1449.6,327.68
+2025-05-31,Notebook,Office Supplies,West,4,51.57,11.74
+2025-05-31,Monitor,Technology,East,5,1352.42,366.38
+2025-06-01,Bookshelf,Furniture,East,3,720.26,171.42
+2025-06-01,Pen Set,Office Supplies,East,6,50.36,13.96
+2025-06-01,Laptop,Technology,South,6,5925.15,1104.2
+2025-06-02,Laptop,Technology,South,5,4562.54,1181.45
+2025-06-02,Keyboard,Technology,East,7,587.16,77.66
+2025-06-02,Printer,Office Supplies,West,6,1458.56,285.29
+2025-06-02,Pen Set,Office Supplies,East,5,41.91,6.53
+2025-06-03,Printer,Office Supplies,West,1,230.33,30.41
+2025-06-03,Printer,Office Supplies,South,7,1850.7,406.98
+2025-06-03,Headphones,Technology,West,2,225.13,55.57
+2025-06-03,Desk,Furniture,East,5,1708.07,313.96
+2025-06-03,Notebook,Office Supplies,South,6,67.86,13.74
+2025-06-04,Pen Set,Office Supplies,East,7,59.36,15.52
+2025-06-04,Desk,Furniture,East,4,1512.69,197.6
+2025-06-05,Headphones,Technology,South,5,550.46,129.39
+2025-06-05,Headphones,Technology,South,3,390.0,73.69
+2025-06-05,Keyboard,Technology,South,5,405.11,81.04
+2025-06-06,Pen Set,Office Supplies,Central,3,26.17,4.39
+2025-06-06,Pen Set,Office Supplies,West,1,8.17,1.6
+2025-06-07,Laptop,Technology,West,2,1910.13,470.67
+2025-06-07,Printer,Office Supplies,East,5,1205.75,337.05
+2025-06-07,Keyboard,Technology,East,1,72.54,11.2
+2025-06-07,Headphones,Technology,South,6,731.92,204.4
+2025-06-08,Printer,Office Supplies,West,5,1310.68,246.51
+2025-06-08,Desk,Furniture,East,7,2543.1,585.97
+2025-06-09,Headphones,Technology,Central,2,226.97,60.24
+2025-06-09,Desk,Furniture,West,2,713.18,132.52
+2025-06-09,Bookshelf,Furniture,South,7,1554.88,218.43
+2025-06-09,Keyboard,Technology,East,4,289.13,62.57
+2025-06-10,Office Chair,Furniture,Central,2,362.55,53.86
+2025-06-10,Pen Set,Office Supplies,West,6,46.1,11.15
+2025-06-10,Bookshelf,Furniture,Central,6,1362.94,183.68
+2025-06-10,Monitor,Technology,West,4,1252.8,234.12
+2025-06-11,Desk,Furniture,South,2,742.1,205.29
+2025-06-12,Laptop,Technology,South,5,4831.31,1132.4
+2025-06-12,Notebook,Office Supplies,South,5,55.28,13.36
+2025-06-12,Pen Set,Office Supplies,East,2,16.76,2.9
+2025-06-12,Monitor,Technology,East,4,1218.84,281.49
+2025-06-13,Keyboard,Technology,West,1,74.59,16.8
+2025-06-13,Headphones,Technology,Central,3,344.4,84.68
+2025-06-13,Pen Set,Office Supplies,West,7,54.97,12.57
+2025-06-13,Desk,Furniture,East,1,331.59,52.24
+2025-06-14,Office Chair,Furniture,West,3,558.5,91.2
+2025-06-14,Notebook,Office Supplies,Central,1,11.43,2.13
+2025-06-14,Laptop,Technology,West,6,5081.38,848.1
+2025-06-15,Laptop,Technology,Central,2,1975.22,322.79
+2025-06-15,Monitor,Technology,West,2,557.27,119.96
+2025-06-15,Pen Set,Office Supplies,East,1,7.77,2.07
+2025-06-16,Monitor,Technology,East,7,2251.91,368.98
+2025-06-16,Pen Set,Office Supplies,South,6,47.19,5.77
+2025-06-16,Desk,Furniture,West,4,1306.72,246.82
+2025-06-17,Printer,Office Supplies,South,7,1811.52,396.68
+2025-06-17,Notebook,Office Supplies,South,1,12.55,3.28
+2025-06-18,Keyboard,Technology,East,6,450.22,95.96
+2025-06-18,Headphones,Technology,East,3,334.24,51.52
+2025-06-19,Desk,Furniture,South,1,380.8,76.4
+2025-06-20,Office Chair,Furniture,Central,7,1375.45,213.57
+2025-06-21,Laptop,Technology,East,3,2828.29,577.08
+2025-06-22,Office Chair,Furniture,South,4,752.66,184.83
+2025-06-22,Monitor,Technology,West,4,1106.95,133.29
+2025-06-22,Laptop,Technology,South,1,844.37,195.17
+2025-06-22,Headphones,Technology,South,4,438.94,119.75
+2025-06-22,Office Chair,Furniture,West,4,649.6,153.84
+2025-06-23,Printer,Office Supplies,Central,3,782.64,197.8
+2025-06-24,Keyboard,Technology,East,6,463.51,71.13
+2025-06-24,Desk,Furniture,South,1,363.06,50.22
+2025-06-24,Pen Set,Office Supplies,Central,7,53.25,13.85
+2025-06-24,Notebook,Office Supplies,East,4,52.29,10.43
+2025-06-25,Headphones,Technology,South,2,239.17,58.45
+2025-06-25,Laptop,Technology,Central,4,3465.48,858.66
+2025-06-25,Notebook,Office Supplies,West,6,66.27,8.04
+2025-06-25,Desk,Furniture,South,5,1778.08,372.6
+2025-06-25,Laptop,Technology,West,3,2717.61,744.46
+2025-06-26,Laptop,Technology,Central,2,1828.32,347.71
+2025-06-26,Office Chair,Furniture,Central,4,769.7,190.38
+2025-06-27,Bookshelf,Furniture,Central,6,1422.98,189.95
+2025-06-27,Pen Set,Office Supplies,West,2,16.63,2.41
+2025-06-27,Monitor,Technology,East,4,1265.25,169.33
+2025-06-27,Office Chair,Furniture,Central,3,558.02,79.43
+2025-06-28,Laptop,Technology,West,1,933.88,171.44
+2025-06-28,Headphones,Technology,East,6,758.28,174.91
+2025-06-28,Bookshelf,Furniture,South,1,207.51,47.85
+2025-06-28,Office Chair,Furniture,West,3,505.05,100.88
+2025-06-29,Bookshelf,Furniture,West,3,639.93,122.9
+2025-06-29,Bookshelf,Furniture,West,7,1555.76,295.76
+2025-06-30,Office Chair,Furniture,West,6,1086.92,233.11
+2025-06-30,Printer,Office Supplies,South,4,1084.17,237.07
+2025-06-30,Office Chair,Furniture,West,5,821.63,104.2
+2025-06-30,Printer,Office Supplies,Central,5,1228.9,314.06
+2025-06-30,Notebook,Office Supplies,West,4,50.8,10.99
+2025-07-01,Pen Set,Office Supplies,West,3,25.28,3.06
+2025-07-01,Monitor,Technology,East,3,822.11,111.14
+2025-07-01,Keyboard,Technology,South,4,288.64,56.07
+2025-07-02,Monitor,Technology,Central,2,547.84,93.38
+2025-07-02,Bookshelf,Furniture,East,3,597.92,136.37
+2025-07-02,Notebook,Office Supplies,East,6,71.05,9.53
+2025-07-02,Notebook,Office Supplies,East,2,23.39,4.42
+2025-07-03,Laptop,Technology,South,5,4470.1,561.06
+2025-07-03,Desk,Furniture,West,5,1735.45,409.57
+2025-07-03,Monitor,Technology,West,4,1176.45,170.1
+2025-07-03,Monitor,Technology,Central,2,557.32,77.2
+2025-07-04,Laptop,Technology,East,1,884.55,241.72
+2025-07-04,Keyboard,Technology,South,6,499.33,68.98
+2025-07-05,Keyboard,Technology,South,5,390.83,87.13
+2025-07-05,Bookshelf,Furniture,East,5,1173.78,177.83
+2025-07-06,Desk,Furniture,West,4,1483.44,239.48
+2025-07-06,Office Chair,Furniture,South,2,356.14,78.0
+2025-07-06,Laptop,Technology,East,4,3839.48,954.75
+2025-07-06,Keyboard,Technology,East,7,556.42,108.28
+2025-07-07,Desk,Furniture,West,4,1270.66,278.52
+2025-07-07,Bookshelf,Furniture,East,4,805.54,186.41
+2025-07-07,Laptop,Technology,East,4,3647.67,441.37
+2025-07-07,Printer,Office Supplies,West,5,1342.4,247.6
+2025-07-07,Headphones,Technology,East,4,504.13,113.49
+2025-07-07,Bookshelf,Furniture,Central,1,217.99,55.61
+2025-07-07,Pen Set,Office Supplies,West,4,33.14,5.63
+2025-07-08,Keyboard,Technology,South,1,81.84,19.78
+2025-07-08,Desk,Furniture,Central,1,323.15,51.92
+2025-07-08,Monitor,Technology,West,3,875.24,225.97
+2025-07-09,Monitor,Technology,West,5,1476.61,260.8
+2025-07-09,Office Chair,Furniture,South,4,708.36,104.07
+2025-07-09,Desk,Furniture,Central,2,735.11,102.97
+2025-07-10,Headphones,Technology,Central,4,504.26,73.31
+2025-07-10,Bookshelf,Furniture,Central,7,1544.06,233.33
+2025-07-10,Notebook,Office Supplies,West,3,32.81,4.66
+2025-07-10,Bookshelf,Furniture,West,6,1413.64,207.03
+2025-07-10,Bookshelf,Furniture,East,7,1396.22,235.45
+2025-07-11,Monitor,Technology,Central,7,2062.56,432.5
+2025-07-11,Laptop,Technology,West,6,5703.0,961.41
+2025-07-11,Pen Set,Office Supplies,East,4,30.29,5.6
+2025-07-12,Pen Set,Office Supplies,East,3,25.05,6.46
+2025-07-12,Printer,Office Supplies,West,6,1536.27,195.6
+2025-07-12,Laptop,Technology,Central,2,1972.31,354.79
+2025-07-13,Pen Set,Office Supplies,Central,5,36.77,6.28
+2025-07-14,Laptop,Technology,West,2,1681.11,341.54
+2025-07-14,Office Chair,Furniture,Central,2,326.46,82.56
+2025-07-14,Monitor,Technology,West,6,1673.0,256.06
+2025-07-15,Office Chair,Furniture,East,7,1264.8,165.46
+2025-07-15,Monitor,Technology,South,1,285.0,57.68
+2025-07-16,Monitor,Technology,South,4,1184.79,252.14
+2025-07-16,Laptop,Technology,West,7,6027.04,1530.61
+2025-07-17,Notebook,Office Supplies,Central,4,51.64,14.0
+2025-07-17,Pen Set,Office Supplies,Central,4,33.0,9.09
+2025-07-17,Office Chair,Furniture,East,3,586.86,100.11
+2025-07-18,Notebook,Office Supplies,West,4,49.73,13.38
+2025-07-19,Monitor,Technology,East,6,1841.02,240.56
+2025-07-19,Office Chair,Furniture,East,6,1167.13,260.81
+2025-07-19,Monitor,Technology,East,5,1573.86,354.82
+2025-07-19,Headphones,Technology,Central,4,456.38,111.72
+2025-07-19,Office Chair,Furniture,Central,5,912.83,130.43
+2025-07-20,Laptop,Technology,West,2,1838.79,292.84
+2025-07-20,Notebook,Office Supplies,East,5,55.02,11.43
+2025-07-20,Headphones,Technology,South,7,841.66,168.5
+2025-07-20,Printer,Office Supplies,West,7,1800.77,337.6
+2025-07-21,Monitor,Technology,South,5,1414.56,369.9
+2025-07-21,Office Chair,Furniture,South,5,878.2,106.33
+2025-07-21,Keyboard,Technology,South,1,82.63,21.57
+2025-07-21,Bookshelf,Furniture,East,7,1415.42,311.13
+2025-07-21,Printer,Office Supplies,South,7,1633.56,400.06
+2025-07-22,Keyboard,Technology,South,7,559.14,118.74
+2025-07-22,Printer,Office Supplies,Central,1,274.63,43.53
+2025-07-23,Pen Set,Office Supplies,West,6,48.07,7.21
+2025-07-23,Notebook,Office Supplies,East,1,11.56,1.39
+2025-07-23,Notebook,Office Supplies,West,5,58.0,13.76
+2025-07-24,Desk,Furniture,Central,4,1477.1,241.4
+2025-07-24,Keyboard,Technology,East,4,297.73,57.56
+2025-07-25,Laptop,Technology,Central,3,2911.25,355.7
+2025-07-25,Bookshelf,Furniture,East,3,642.96,169.94
+2025-07-26,Pen Set,Office Supplies,East,5,42.72,6.32
+2025-07-26,Notebook,Office Supplies,South,7,83.35,23.12
+2025-07-27,Keyboard,Technology,West,1,77.68,14.3
+2025-07-27,Laptop,Technology,West,7,6270.82,1442.51
+2025-07-28,Laptop,Technology,West,1,839.83,220.49
+2025-07-28,Desk,Furniture,East,3,988.31,245.06
+2025-07-28,Monitor,Technology,South,2,613.96,97.87
+2025-07-28,Notebook,Office Supplies,South,7,80.3,13.2
+2025-07-29,Notebook,Office Supplies,East,1,11.16,2.19
+2025-07-29,Notebook,Office Supplies,South,2,25.61,6.91
+2025-07-30,Laptop,Technology,Central,2,1725.94,238.81
+2025-07-30,Office Chair,Furniture,East,5,944.97,251.44
+2025-07-30,Headphones,Technology,West,2,231.95,47.97
+2025-07-31,Notebook,Office Supplies,East,2,22.04,3.35
+2025-07-31,Desk,Furniture,South,1,321.77,47.72
+2025-08-01,Bookshelf,Furniture,West,4,841.76,107.02
+2025-08-01,Desk,Furniture,West,5,1770.52,309.68
+2025-08-02,Printer,Office Supplies,Central,4,940.98,245.08
+2025-08-02,Monitor,Technology,West,4,1240.26,315.0
+2025-08-02,Office Chair,Furniture,Central,3,497.33,78.94
+2025-08-02,Office Chair,Furniture,Central,5,864.52,112.83
+2025-08-03,Headphones,Technology,Central,4,489.33,109.93
+2025-08-03,Headphones,Technology,West,7,781.59,127.08
+2025-08-03,Pen Set,Office Supplies,East,1,7.39,1.58
+2025-08-03,Desk,Furniture,South,3,983.24,194.25
+2025-08-03,Desk,Furniture,Central,5,1648.47,434.68
+2025-08-04,Notebook,Office Supplies,South,1,12.36,2.94
+2025-08-04,Laptop,Technology,Central,2,1621.78,441.59
+2025-08-05,Printer,Office Supplies,West,7,1586.43,311.09
+2025-08-05,Headphones,Technology,South,6,676.95,136.93
+2025-08-05,Laptop,Technology,West,1,896.09,235.97
+2025-08-06,Laptop,Technology,East,1,843.56,206.45
+2025-08-06,Desk,Furniture,East,2,684.27,151.38
+2025-08-06,Laptop,Technology,West,1,834.06,159.32
+2025-08-06,Keyboard,Technology,South,4,349.3,94.6
+2025-08-06,Keyboard,Technology,South,6,485.03,104.4
+2025-08-07,Office Chair,Furniture,East,1,176.31,28.61
+2025-08-07,Laptop,Technology,West,3,2669.47,577.51
+2025-08-08,Headphones,Technology,Central,6,683.56,181.14
+2025-08-08,Laptop,Technology,South,4,3792.76,761.49
+2025-08-08,Office Chair,Furniture,East,6,979.21,174.49
+2025-08-08,Notebook,Office Supplies,East,4,43.41,12.08
+2025-08-08,Printer,Office Supplies,West,7,1852.75,231.75
+2025-08-09,Pen Set,Office Supplies,Central,5,41.85,10.54
+2025-08-09,Pen Set,Office Supplies,East,1,8.11,2.18
+2025-08-09,Monitor,Technology,Central,6,1791.52,279.77
+2025-08-09,Notebook,Office Supplies,South,4,49.49,12.65
+2025-08-10,Laptop,Technology,East,7,5799.16,1565.52
+2025-08-10,Pen Set,Office Supplies,South,4,33.81,5.56
+2025-08-11,Monitor,Technology,Central,2,559.47,68.26
+2025-08-11,Notebook,Office Supplies,Central,7,82.25,19.28
+2025-08-11,Office Chair,Furniture,West,5,910.96,235.24
+2025-08-12,Keyboard,Technology,West,5,407.39,102.64
+2025-08-12,Printer,Office Supplies,East,7,1790.92,496.07
+2025-08-12,Monitor,Technology,South,3,954.01,145.63
+2025-08-13,Laptop,Technology,Central,1,988.55,165.14
+2025-08-13,Pen Set,Office Supplies,Central,5,42.21,7.8
+2025-08-13,Desk,Furniture,East,7,2436.15,508.07
+2025-08-14,Notebook,Office Supplies,Central,4,43.62,6.01
+2025-08-14,Headphones,Technology,East,6,653.21,110.07
+2025-08-14,Keyboard,Technology,South,3,228.13,27.56
+2025-08-15,Desk,Furniture,South,3,1104.24,136.85
+2025-08-15,Headphones,Technology,West,7,922.38,110.72
+2025-08-16,Keyboard,Technology,Central,6,453.17,109.67
+2025-08-16,Keyboard,Technology,Central,2,175.06,47.4
+2025-08-18,Bookshelf,Furniture,West,4,879.9,180.91
+2025-08-18,Printer,Office Supplies,East,3,767.05,202.25
+2025-08-18,Monitor,Technology,West,5,1626.39,346.93
+2025-08-19,Bookshelf,Furniture,Central,3,599.61,137.63
+2025-08-19,Printer,Office Supplies,South,6,1388.31,350.09
+2025-08-20,Monitor,Technology,South,5,1580.68,356.23
+2025-08-21,Monitor,Technology,South,2,640.81,117.1
+2025-08-21,Pen Set,Office Supplies,East,3,22.47,4.94
+2025-08-21,Laptop,Technology,Central,4,3421.61,823.95
+2025-08-21,Office Chair,Furniture,West,6,1011.26,191.82
+2025-08-22,Headphones,Technology,South,2,249.94,32.0
+2025-08-23,Desk,Furniture,South,4,1496.22,414.44
+2025-08-23,Pen Set,Office Supplies,East,3,22.01,4.05
+2025-08-24,Keyboard,Technology,South,6,473.5,128.31
+2025-08-24,Bookshelf,Furniture,South,7,1440.65,298.51
+2025-08-24,Headphones,Technology,South,6,709.96,107.97
+2025-08-25,Notebook,Office Supplies,East,2,23.83,3.31
+2025-08-25,Pen Set,Office Supplies,West,2,16.71,2.11
+2025-08-25,Bookshelf,Furniture,South,1,216.4,52.19
+2025-08-25,Laptop,Technology,South,3,2541.78,515.1
+2025-08-25,Desk,Furniture,Central,1,330.12,82.36
+2025-08-25,Keyboard,Technology,West,2,156.19,27.4
+2025-08-26,Bookshelf,Furniture,South,3,635.34,162.6
+2025-08-27,Office Chair,Furniture,Central,6,1174.84,260.6
+2025-08-27,Laptop,Technology,West,7,5899.04,855.89
+2025-08-27,Notebook,Office Supplies,Central,4,51.13,11.64
+2025-08-27,Laptop,Technology,East,4,3775.02,965.15
+2025-08-27,Office Chair,Furniture,East,3,577.63,108.38
+2025-08-27,Pen Set,Office Supplies,East,5,41.57,8.29
+2025-08-28,Keyboard,Technology,Central,4,295.57,54.85
+2025-08-28,Laptop,Technology,Central,2,1792.26,382.99
+2025-08-28,Laptop,Technology,South,5,4692.97,1278.34
+2025-08-30,Printer,Office Supplies,South,4,960.19,224.02
+2025-08-30,Keyboard,Technology,East,1,74.69,17.77
+2025-08-31,Desk,Furniture,West,1,375.06,88.88
+2025-08-31,Pen Set,Office Supplies,East,5,36.96,4.71
+2025-08-31,Desk,Furniture,Central,3,1009.18,262.65
+2025-09-01,Desk,Furniture,Central,4,1449.95,311.51
+2025-09-02,Keyboard,Technology,West,4,336.53,56.91
+2025-09-02,Printer,Office Supplies,South,6,1538.25,399.62
+2025-09-02,Bookshelf,Furniture,East,1,216.15,32.71
+2025-09-03,Office Chair,Furniture,East,1,188.27,50.91
+2025-09-03,Monitor,Technology,East,4,1259.01,261.74
+2025-09-03,Laptop,Technology,West,3,2570.3,621.1
+2025-09-03,Notebook,Office Supplies,Central,6,77.51,19.27
+2025-09-04,Printer,Office Supplies,East,4,956.07,134.95
+2025-09-04,Pen Set,Office Supplies,South,4,35.14,5.97
+2025-09-04,Printer,Office Supplies,South,2,466.17,91.51
+2025-09-05,Desk,Furniture,South,6,2006.7,329.52
+2025-09-05,Desk,Furniture,South,2,715.86,158.94
+2025-09-05,Laptop,Technology,South,3,2798.1,410.6
+2025-09-05,Bookshelf,Furniture,South,5,1083.55,136.54
+2025-09-06,Notebook,Office Supplies,West,6,71.73,17.9
+2025-09-06,Laptop,Technology,West,1,962.08,149.93
+2025-09-07,Pen Set,Office Supplies,South,5,38.0,6.16
+2025-09-07,Monitor,Technology,South,1,302.39,44.13
+2025-09-07,Desk,Furniture,West,1,369.74,88.84
+2025-09-08,Keyboard,Technology,South,2,145.77,39.47
+2025-09-08,Keyboard,Technology,Central,7,545.61,119.11
+2025-09-08,Laptop,Technology,Central,6,5465.28,752.89
+2025-09-09,Desk,Furniture,West,3,1075.92,227.13
+2025-09-09,Desk,Furniture,East,3,1133.76,254.1
+2025-09-10,Headphones,Technology,East,7,810.28,225.29
+2025-09-12,Headphones,Technology,East,7,855.97,149.18
+2025-09-12,Printer,Office Supplies,Central,2,454.61,113.33
+2025-09-12,Keyboard,Technology,East,2,146.04,36.95
+2025-09-13,Bookshelf,Furniture,Central,7,1387.65,374.87
+2025-09-13,Pen Set,Office Supplies,West,5,38.9,10.03
+2025-09-13,Printer,Office Supplies,East,6,1461.97,323.27
+2025-09-13,Office Chair,Furniture,West,2,379.5,45.71
+2025-09-14,Keyboard,Technology,South,7,582.4,79.62
+2025-09-14,Keyboard,Technology,West,3,258.92,40.6
+2025-09-15,Notebook,Office Supplies,South,7,76.01,10.54
+2025-09-16,Keyboard,Technology,Central,2,172.88,31.35
+2025-09-17,Laptop,Technology,Central,7,6874.62,1045.46
+2025-09-17,Laptop,Technology,South,6,5717.73,771.2
+2025-09-18,Keyboard,Technology,East,2,172.62,38.53
+2025-09-19,Pen Set,Office Supplies,Central,4,30.57,6.57
+2025-09-20,Notebook,Office Supplies,South,6,74.76,16.36
+2025-09-21,Monitor,Technology,East,4,1098.12,264.12
+2025-09-21,Laptop,Technology,East,3,2757.32,459.32
+2025-09-21,Office Chair,Furniture,West,4,744.16,159.93
+2025-09-22,Headphones,Technology,West,4,470.19,125.6
+2025-09-22,Printer,Office Supplies,West,7,1602.18,296.73
+2025-09-22,Laptop,Technology,West,1,843.27,109.23
+2025-09-23,Desk,Furniture,East,3,1093.39,237.92
+2025-09-23,Notebook,Office Supplies,South,5,65.32,11.22
+2025-09-23,Pen Set,Office Supplies,West,7,55.08,10.32
+2025-09-24,Keyboard,Technology,East,7,614.92,76.33
+2025-09-25,Notebook,Office Supplies,Central,3,36.32,5.72
+2025-09-25,Bookshelf,Furniture,East,5,1042.59,251.56
+2025-09-26,Notebook,Office Supplies,South,3,37.78,4.74
+2025-09-26,Keyboard,Technology,East,5,436.89,114.76
+2025-09-26,Laptop,Technology,Central,5,4293.85,654.21
+2025-09-26,Office Chair,Furniture,East,5,827.45,123.0
+2025-09-26,Pen Set,Office Supplies,South,2,16.57,3.43
+2025-09-26,Office Chair,Furniture,East,6,1170.78,238.05
+2025-09-26,Desk,Furniture,Central,1,331.71,89.17
+2025-09-27,Notebook,Office Supplies,South,2,24.85,4.76
+2025-09-28,Desk,Furniture,South,2,696.25,191.41
+2025-09-28,Keyboard,Technology,Central,2,160.22,29.72
+2025-09-28,Pen Set,Office Supplies,South,3,25.37,6.03
+2025-09-28,Laptop,Technology,East,4,3621.51,1005.51
+2025-09-28,Notebook,Office Supplies,South,1,11.84,2.79
+2025-09-28,Bookshelf,Furniture,West,1,205.69,36.56
+2025-09-29,Laptop,Technology,Central,4,3398.26,479.3
+2025-09-29,Bookshelf,Furniture,Central,2,475.74,58.01
+2025-09-29,Pen Set,Office Supplies,South,1,8.72,2.43
+2025-09-30,Printer,Office Supplies,South,1,269.59,45.55
+2025-09-30,Bookshelf,Furniture,South,3,627.59,76.61
+2025-09-30,Monitor,Technology,South,7,2094.17,559.81
+2025-10-01,Desk,Furniture,Central,1,327.33,50.49
+2025-10-02,Office Chair,Furniture,East,3,576.66,159.79
+2025-10-02,Office Chair,Furniture,East,2,376.62,54.11
+2025-10-02,Office Chair,Furniture,Central,4,712.78,110.45
+2025-10-02,Notebook,Office Supplies,East,4,48.69,12.12
+2025-10-02,Pen Set,Office Supplies,West,6,50.98,8.34
+2025-10-03,Headphones,Technology,South,2,218.61,32.62
+2025-10-03,Office Chair,Furniture,East,5,954.74,179.63
+2025-10-03,Notebook,Office Supplies,South,6,65.77,18.16
+2025-10-03,Headphones,Technology,East,6,749.18,118.36
+2025-10-05,Pen Set,Office Supplies,West,1,8.29,1.29
+2025-10-05,Printer,Office Supplies,East,4,941.0,222.17
+2025-10-06,Headphones,Technology,West,5,613.19,164.29
+2025-10-06,Pen Set,Office Supplies,East,7,54.85,7.4
+2025-10-07,Printer,Office Supplies,West,6,1355.8,189.67
+2025-10-08,Desk,Furniture,South,1,366.79,97.89
+2025-10-08,Office Chair,Furniture,South,7,1367.61,177.3
+2025-10-09,Bookshelf,Furniture,East,7,1531.75,260.48
+2025-10-09,Pen Set,Office Supplies,South,5,43.05,10.2
+2025-10-09,Laptop,Technology,Central,4,3529.73,923.14
+2025-10-10,Pen Set,Office Supplies,South,2,15.16,2.96
+2025-10-10,Desk,Furniture,East,5,1735.69,292.51
+2025-10-10,Laptop,Technology,West,4,3252.2,791.02
+2025-10-11,Bookshelf,Furniture,West,4,851.39,220.77
+2025-10-11,Notebook,Office Supplies,East,5,65.9,8.56
+2025-10-11,Pen Set,Office Supplies,Central,5,39.96,7.27
+2025-10-11,Keyboard,Technology,West,2,161.86,33.73
+2025-10-11,Pen Set,Office Supplies,East,7,60.43,13.7
+2025-10-12,Headphones,Technology,East,2,243.85,39.18
+2025-10-12,Monitor,Technology,East,1,306.41,44.2
+2025-10-12,Keyboard,Technology,East,7,537.42,136.72
+2025-10-12,Monitor,Technology,East,6,1633.16,319.33
+2025-10-13,Keyboard,Technology,West,3,231.11,29.33
+2025-10-13,Desk,Furniture,Central,7,2663.23,479.72
+2025-10-14,Office Chair,Furniture,West,1,188.36,30.16
+2025-10-14,Keyboard,Technology,Central,7,567.22,85.47
+2025-10-15,Bookshelf,Furniture,Central,1,218.49,53.25
+2025-10-15,Keyboard,Technology,Central,4,344.76,77.0
+2025-10-15,Monitor,Technology,South,7,2265.65,570.44
+2025-10-16,Bookshelf,Furniture,South,3,691.59,94.76
+2025-10-16,Laptop,Technology,West,2,1923.58,260.84
+2025-10-17,Monitor,Technology,West,7,2235.99,526.52
+2025-10-18,Pen Set,Office Supplies,South,2,17.56,3.8
+2025-10-18,Laptop,Technology,South,1,812.64,173.85
+2025-10-18,Laptop,Technology,West,6,5003.0,906.35
+2025-10-18,Printer,Office Supplies,West,1,247.32,42.88
+2025-10-19,Bookshelf,Furniture,East,5,1009.27,135.63
+2025-10-19,Keyboard,Technology,East,1,82.13,10.76
+2025-10-20,Pen Set,Office Supplies,South,2,14.57,3.24
+2025-10-20,Printer,Office Supplies,East,7,1599.2,303.76
+2025-10-20,Laptop,Technology,West,4,3315.46,662.33
+2025-10-21,Laptop,Technology,South,7,6158.11,1578.29
+2025-10-21,Bookshelf,Furniture,East,5,1098.42,184.52
+2025-10-22,Printer,Office Supplies,West,3,687.02,131.01
+2025-10-22,Keyboard,Technology,South,2,157.32,31.81
+2025-10-22,Bookshelf,Furniture,South,5,1205.7,243.51
+2025-10-23,Monitor,Technology,West,4,1244.57,330.6
+2025-10-23,Printer,Office Supplies,South,7,1800.96,485.41
+2025-10-23,Bookshelf,Furniture,West,6,1191.09,223.36
+2025-10-23,Desk,Furniture,South,1,345.78,56.89
+2025-10-23,Desk,Furniture,East,5,1898.95,364.85
+2025-10-24,Headphones,Technology,South,4,458.54,77.94
+2025-10-24,Notebook,Office Supplies,West,2,25.96,4.12
+2025-10-25,Bookshelf,Furniture,West,1,200.23,25.29
+2025-10-26,Keyboard,Technology,West,4,332.97,43.5
+2025-10-27,Headphones,Technology,South,5,612.95,148.57
+2025-10-27,Monitor,Technology,West,6,1964.75,290.88
+2025-10-28,Laptop,Technology,East,3,2894.47,708.5
+2025-10-28,Pen Set,Office Supplies,South,1,8.7,1.8
+2025-10-28,Printer,Office Supplies,South,6,1561.4,237.8
+2025-10-29,Desk,Furniture,Central,2,716.1,164.75
+2025-10-29,Headphones,Technology,East,4,447.78,62.09
+2025-10-29,Bookshelf,Furniture,West,6,1376.89,280.06
+2025-10-29,Keyboard,Technology,Central,4,326.61,56.82
+2025-10-29,Notebook,Office Supplies,South,7,76.49,10.26
+2025-10-30,Monitor,Technology,Central,7,2287.51,601.18
+2025-10-30,Printer,Office Supplies,East,4,1037.61,164.67
+2025-10-30,Bookshelf,Furniture,South,5,1088.16,270.88
+2025-10-30,Monitor,Technology,South,1,302.51,78.55
+2025-10-30,Notebook,Office Supplies,East,7,78.46,14.56
+2025-10-31,Notebook,Office Supplies,Central,6,76.87,19.13
+2025-10-31,Headphones,Technology,West,7,882.86,188.81
+2025-10-31,Monitor,Technology,East,5,1419.61,173.62
+2025-11-01,Monitor,Technology,East,5,1595.46,327.16
+2025-11-01,Headphones,Technology,East,5,605.0,146.35
+2025-11-01,Headphones,Technology,Central,2,230.82,62.67
+2025-11-01,Office Chair,Furniture,East,3,571.32,131.68
+2025-11-02,Bookshelf,Furniture,South,1,241.3,59.71
+2025-11-02,Pen Set,Office Supplies,West,7,60.12,10.07
+2025-11-03,Headphones,Technology,Central,2,244.74,49.03
+2025-11-03,Notebook,Office Supplies,Central,5,56.45,11.5
+2025-11-04,Notebook,Office Supplies,East,6,65.16,10.45
+2025-11-04,Printer,Office Supplies,East,2,467.06,126.9
+2025-11-04,Office Chair,Furniture,East,4,771.34,179.1
+2025-11-04,Notebook,Office Supplies,South,4,47.92,8.07
+2025-11-04,Printer,Office Supplies,East,1,266.23,35.11
+2025-11-05,Laptop,Technology,West,2,1873.37,336.68
+2025-11-05,Pen Set,Office Supplies,Central,5,40.59,10.31
+2025-11-06,Keyboard,Technology,South,5,374.27,46.65
+2025-11-06,Laptop,Technology,West,4,3337.36,761.16
+2025-11-06,Monitor,Technology,South,3,949.54,149.56
+2025-11-07,Headphones,Technology,West,4,520.26,103.8
+2025-11-07,Printer,Office Supplies,South,3,757.11,179.76
+2025-11-08,Desk,Furniture,East,7,2482.98,399.88
+2025-11-08,Pen Set,Office Supplies,South,5,41.21,9.2
+2025-11-09,Pen Set,Office Supplies,East,3,22.19,5.82
+2025-11-09,Printer,Office Supplies,East,4,1020.74,141.15
+2025-11-09,Monitor,Technology,Central,6,1839.8,267.98
+2025-11-09,Headphones,Technology,East,7,902.14,183.15
+2025-11-09,Laptop,Technology,East,5,4150.36,840.61
+2025-11-09,Monitor,Technology,West,7,2232.62,434.64
+2025-11-09,Desk,Furniture,East,4,1280.75,230.63
+2025-11-09,Desk,Furniture,South,3,1070.95,276.14
+2025-11-10,Desk,Furniture,South,7,2273.76,517.02
+2025-11-10,Monitor,Technology,East,5,1426.96,320.59
+2025-11-10,Office Chair,Furniture,West,6,993.65,121.88
+2025-11-11,Bookshelf,Furniture,East,6,1309.05,217.67
+2025-11-11,Headphones,Technology,Central,2,254.18,60.8
+2025-11-11,Headphones,Technology,Central,2,252.09,39.48
+2025-11-11,Desk,Furniture,Central,2,729.32,119.2
+2025-11-12,Laptop,Technology,East,5,4453.82,703.74
+2025-11-12,Bookshelf,Furniture,East,6,1305.56,264.21
+2025-11-12,Keyboard,Technology,West,1,87.36,11.16
+2025-11-12,Pen Set,Office Supplies,South,2,16.19,2.37
+2025-11-12,Pen Set,Office Supplies,East,6,46.95,9.4
+2025-11-13,Keyboard,Technology,South,5,367.72,58.36
+2025-11-13,Laptop,Technology,South,7,5909.32,1372.61
+2025-11-13,Desk,Furniture,South,2,706.78,92.33
+2025-11-14,Office Chair,Furniture,Central,6,1017.63,262.63
+2025-11-14,Headphones,Technology,West,5,611.65,131.61
+2025-11-14,Keyboard,Technology,West,5,380.79,99.68
+2025-11-14,Monitor,Technology,South,4,1161.47,290.8
+2025-11-15,Headphones,Technology,West,1,121.97,19.89
+2025-11-15,Office Chair,Furniture,South,7,1152.33,190.01
+2025-11-16,Printer,Office Supplies,West,6,1493.98,322.7
+2025-11-16,Bookshelf,Furniture,Central,6,1297.55,307.36
+2025-11-16,Headphones,Technology,Central,2,244.66,55.82
+2025-11-16,Desk,Furniture,East,5,1900.81,479.53
+2025-11-17,Bookshelf,Furniture,East,7,1563.91,277.55
+2025-11-17,Monitor,Technology,East,4,1241.17,167.39
+2025-11-19,Laptop,Technology,West,3,2714.7,600.51
+2025-11-19,Bookshelf,Furniture,Central,5,1005.4,237.96
+2025-11-19,Notebook,Office Supplies,West,7,75.71,20.94
+2025-11-20,Office Chair,Furniture,East,4,780.84,182.06
+2025-11-20,Desk,Furniture,West,6,1988.12,251.96
+2025-11-20,Notebook,Office Supplies,Central,1,12.79,3.33
+2025-11-21,Headphones,Technology,South,6,680.5,124.11
+2025-11-21,Laptop,Technology,West,5,4856.11,741.48
+2025-11-21,Keyboard,Technology,East,3,262.63,40.79
+2025-11-21,Headphones,Technology,South,1,119.31,33.01
+2025-11-22,Printer,Office Supplies,South,4,910.44,208.63
+2025-11-22,Notebook,Office Supplies,West,6,79.12,17.87
+2025-11-23,Headphones,Technology,West,1,121.47,24.75
+2025-11-23,Bookshelf,Furniture,West,4,884.15,141.97
+2025-11-23,Printer,Office Supplies,West,7,1862.82,492.61
+2025-11-24,Keyboard,Technology,South,1,72.05,16.03
+2025-11-24,Monitor,Technology,South,2,641.66,170.86
+2025-11-24,Laptop,Technology,Central,5,4331.58,1168.0
+2025-11-25,Keyboard,Technology,Central,4,295.11,66.02
+2025-11-25,Office Chair,Furniture,Central,4,650.0,145.54
+2025-11-26,Keyboard,Technology,West,6,476.5,86.13
+2025-11-27,Printer,Office Supplies,Central,1,244.85,46.9
+2025-11-27,Keyboard,Technology,East,3,222.48,32.1
+2025-11-28,Keyboard,Technology,West,2,148.66,28.53
+2025-11-28,Keyboard,Technology,Central,4,299.04,63.06
+2025-11-30,Bookshelf,Furniture,East,6,1231.84,159.47
+2025-11-30,Notebook,Office Supplies,West,1,12.24,1.6
+2025-11-30,Headphones,Technology,East,4,438.56,107.62
+2025-12-01,Desk,Furniture,South,5,1924.01,402.98
+2025-12-01,Keyboard,Technology,East,5,366.12,96.41
+2025-12-02,Keyboard,Technology,South,2,168.3,32.31
+2025-12-02,Desk,Furniture,West,5,1771.52,371.5
+2025-12-02,Monitor,Technology,East,7,2023.82,535.44
+2025-12-02,Laptop,Technology,South,3,2562.45,372.0
+2025-12-03,Laptop,Technology,Central,4,3803.39,595.06
+2025-12-03,Office Chair,Furniture,West,4,785.55,113.71
+2025-12-03,Bookshelf,Furniture,South,5,1185.69,212.75
+2025-12-03,Notebook,Office Supplies,East,4,45.22,11.63
+2025-12-04,Laptop,Technology,West,7,6410.5,884.51
+2025-12-04,Office Chair,Furniture,Central,4,783.79,147.02
+2025-12-05,Printer,Office Supplies,Central,2,533.9,65.04
+2025-12-05,Monitor,Technology,West,7,1974.96,359.19
+2025-12-05,Keyboard,Technology,West,3,242.23,66.55
+2025-12-05,Desk,Furniture,Central,5,1874.24,489.57
+2025-12-05,Keyboard,Technology,Central,5,438.53,89.62
+2025-12-06,Notebook,Office Supplies,East,5,63.87,9.44
+2025-12-07,Monitor,Technology,East,1,308.27,85.58
+2025-12-07,Office Chair,Furniture,West,3,554.07,88.51
+2025-12-07,Desk,Furniture,East,5,1780.43,379.15
+2025-12-08,Pen Set,Office Supplies,Central,3,22.52,3.82
+2025-12-08,Headphones,Technology,South,3,392.44,84.81
+2025-12-08,Headphones,Technology,West,6,693.8,166.45
+2025-12-08,Keyboard,Technology,South,3,222.73,57.68
+2025-12-09,Headphones,Technology,Central,3,349.65,88.21
+2025-12-09,Pen Set,Office Supplies,South,1,8.54,1.03
+2025-12-10,Notebook,Office Supplies,East,1,11.41,2.54
+2025-12-10,Laptop,Technology,East,3,2609.39,435.78
+2025-12-10,Notebook,Office Supplies,East,6,70.02,14.91
+2025-12-11,Printer,Office Supplies,East,3,685.47,143.09
+2025-12-11,Printer,Office Supplies,West,3,755.93,178.76
+2025-12-12,Bookshelf,Furniture,West,3,676.11,188.49
+2025-12-13,Desk,Furniture,East,2,712.19,89.21
+2025-12-14,Pen Set,Office Supplies,Central,7,52.11,14.53
+2025-12-14,Desk,Furniture,South,7,2319.75,570.38
+2025-12-15,Laptop,Technology,South,2,1629.75,253.45
+2025-12-15,Office Chair,Furniture,West,2,375.48,80.71
+2025-12-15,Pen Set,Office Supplies,Central,3,25.89,3.11
+2025-12-16,Desk,Furniture,West,1,356.05,82.47
+2025-12-16,Notebook,Office Supplies,Central,6,69.72,18.11
+2025-12-17,Headphones,Technology,South,4,493.71,123.22
+2025-12-17,Notebook,Office Supplies,South,7,78.65,16.05
+2025-12-18,Headphones,Technology,West,3,391.58,68.91
+2025-12-18,Keyboard,Technology,West,5,429.45,63.71
+2025-12-18,Desk,Furniture,South,1,319.37,83.47
+2025-12-18,Office Chair,Furniture,South,1,185.22,22.92
+2025-12-18,Office Chair,Furniture,South,6,1029.25,126.96
+2025-12-19,Bookshelf,Furniture,South,5,1124.63,154.02
+2025-12-19,Headphones,Technology,West,4,476.43,90.6
+2025-12-19,Printer,Office Supplies,West,4,1006.85,262.99
+2025-12-20,Notebook,Office Supplies,Central,7,79.08,19.39
+2025-12-20,Headphones,Technology,Central,1,121.12,25.69
+2025-12-20,Pen Set,Office Supplies,South,5,40.85,8.81
+2025-12-21,Headphones,Technology,South,6,696.33,92.12
+2025-12-21,Notebook,Office Supplies,East,5,55.1,12.13
+2025-12-22,Laptop,Technology,South,5,4762.97,1086.99
+2025-12-22,Desk,Furniture,South,5,1757.1,315.85
+2025-12-22,Printer,Office Supplies,West,6,1462.07,187.26
+2025-12-22,Printer,Office Supplies,West,5,1222.98,283.18
+2025-12-22,Pen Set,Office Supplies,West,2,17.06,3.43
+2025-12-22,Laptop,Technology,Central,5,4288.17,968.76
+2025-12-23,Laptop,Technology,West,4,3569.35,651.72
+2025-12-23,Monitor,Technology,South,4,1168.4,221.03
+2025-12-24,Keyboard,Technology,East,5,378.1,99.56
+2025-12-24,Monitor,Technology,East,3,855.6,237.88
+2025-12-24,Notebook,Office Supplies,South,3,37.31,5.15
+2025-12-24,Laptop,Technology,Central,6,5236.73,721.41
+2025-12-25,Headphones,Technology,South,3,367.01,82.41
+2025-12-25,Office Chair,Furniture,West,6,1120.92,278.09
+2025-12-26,Printer,Office Supplies,South,2,511.69,132.1
+2025-12-26,Pen Set,Office Supplies,Central,1,7.8,0.95
+2025-12-27,Desk,Furniture,East,7,2336.79,432.58
+2025-12-27,Office Chair,Furniture,East,2,324.83,62.37
+2025-12-27,Laptop,Technology,West,5,4363.72,634.86
+2025-12-28,Office Chair,Furniture,East,7,1290.85,316.27
+2025-12-29,Headphones,Technology,East,6,659.92,142.88
+2025-12-29,Headphones,Technology,South,6,707.64,129.69
+2025-12-30,Pen Set,Office Supplies,Central,6,46.14,5.83
+2025-12-30,Notebook,Office Supplies,East,1,12.92,2.12
+2025-12-30,Headphones,Technology,Central,7,819.78,139.9
+2025-12-30,Laptop,Technology,Central,1,861.39,176.63
+2025-12-30,Keyboard,Technology,South,2,154.05,24.75
+2025-12-31,Printer,Office Supplies,Central,3,816.1,131.79
+2025-12-31,Pen Set,Office Supplies,East,5,42.54,8.58
+2025-12-31,Bookshelf,Furniture,Central,5,1043.13,131.91
+2025-12-31,Monitor,Technology,West,3,817.1,190.3
+2025-12-31,Office Chair,Furniture,Central,3,582.9,85.7
+2025-02-15,Office Chair,Furniture,South,1,162.66,32.07
